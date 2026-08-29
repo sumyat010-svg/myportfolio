@@ -4,165 +4,368 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Portfolio</title>
     <link rel="stylesheet" href="portfolio.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
-        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
 
 <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">My Portfolio</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse " id="navbarSupportedContent">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#home">About Me</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link " href="#about">Languages</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#project">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#social">Social</a>
-                    </li>
-                </ul>
-                <button class="button" id="themeToggle"><i class="fa-solid fa-moon"></i></button>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>My Portfolio</title>
+
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+
+        <!-- Navbar -->
+        <header class="navbar">
+            <div class="container nav-container">
+
+                <a href="#" class="logo">
+                    <span>&lt;/&gt;</span> My portfolio
+                </a>
+
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <a href="#contact" class="hire-btn">
+                    Hire Me
+                </a>
 
             </div>
-        </div>
-    </nav>
-    <!-- Navbar -->
+        </header>
 
-    <!-- Home -->
-    <section id="home" class="home-section">
-        <div class="card " style="max-width: 80%;">
-            <div class="row g-0">
-                <div class="col-md-4">
-                    <img src="./photos/download.png" class="img-fluid rounded-start" alt="...">
-                </div>
-                <div class="col-md-8">
-                    <div class="card-body">
-                        <h4 class="card-title">I'm Su Myat Noe.</h4>
-                        <h5 class="card-title">I'm a Web Developer</h5>
-                        <p class="card-text">This is a wider card with supporting text below as a natural lead-in to
-                            additional content. This content is a little bit longer.</p>
-                        <div class="image">
-                            <a href="https://www.facebook.com/su.myat.noe.297003?mibextid=wwXIfr&mibextid=wwXIfr"><img
-                                    class="imag" src="./photos/download (2).png" alt=""></a>
-                            <a href="https://github.com/sumyat010-svg"><img class="images"
-                                    src="./photos/download (3).png" alt=""></a>
-                        </div>
-                        <a class="Cv" href="./Professional CV Resume.pdf"><button>Download CV</button></a>
+
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <span class="small-title">
+                        I'M A Software Engineer
+                    </span>
+
+                    <h1>
+                        Hello, I'm <span>Su Myat Noe</span>
+                    </h1>
+
+                    <h2>
+                        I build things for my portfolio with modern technologies.
+                    </h2>
+
+                    <p>
+                        I'm a passionate software engineer with experience in building web applications.
+                        I specialize in creating efficient and scalable solutions that meet client needs.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="primary-btn">
+                            View My Work
+                        </a>
+
+                        <a href="./Professional CV Resume.pdf" class="secondary-btn">
+                            Download CV
+                        </a>
                     </div>
+
+                    <div class="technologies">
+                        <p>TECHNOLOGIES I WORK WITH</p>
+
+                        <div class="tech-icons">
+                            <span>HTML <img src="./photos/icons8-html-48.png" alt="icon"></span>
+                            <span>CSS <img src="./photos/icons8-css-48.png" alt="icon"></span>
+                            <span>JS <img src="./photos/icons8-javascript-48.png" alt="icon"></span>
+                            <span>Kotlin <img src="./photos/icons8-kotlin-48.png" alt="icon"></span>
+                            <span>C# <img src="./photos/icons8-c-64.png" alt="icon"></span>
+                            <span>.Netframework <img src="./photos/icons8-.net-framework-48.png" alt="icon"></span>
+                            <span>Bootstrap <img src="./photos/icons8-bootstrap-48.png" alt="icon"></span>
+                            <span>MySQL <img src="./photos/icons8-mysql-24.png" alt="icon"></span>
+                            <span>Git <img src="./photos/icons8-git-48.png" alt="icon"></span>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="hero-image">
+
+                    <div class="purple-circle"></div>
+
+                    <img src="./photos/profile.png" alt=" Profile Picture">
+
+                    <div class="code-card">
+                        <small>&lt;/&gt; Code</small>
+
+                        <pre>
+const developer = {
+  name: "Su Myat Noe",
+  skills: ["HTML", "CSS", "JavaScript", "Kotlin", "C#", ".NET Framework", "Bootstrap", "MySQL"],
+  passion: "building"
+};
+                    </pre>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- About -->
+        <section id="about" class="about">
+            <div class="container about-container">
+
+                <div class="about-text">
+
+                    <span class="small-title">ABOUT ME</span>
+
+                    <h2>
+
+                    </h2>
+
+                    <p>
+                        I'm a Software Engineer with a passion for building web applications and learning new
+                        technologies.
+                        I have experience in front-end and back-end development, and I enjoy creating efficient and
+                        scalable solutions.
+                    </p>
+
+                    <a href="#" class="secondary-btn">
+                        Learn More About Me
+                    </a>
+
                 </div>
             </div>
-        </div>
-    </section>
-    <!-- Home -->
-    <!-- About -->
-    <section id="about" class="about-section">
-        <div class="cardabout" style="width: 18rem;">
-            <img src="./photos/download (1).png" class="card-img-top" alt="...">
-            <div class="card-bodyabout">
-                <p class="card-text">I create the responsive website with html, css and javascript. I also show in
-                    Github. </p>
-            </div>
-        </div>
-        <div class="cardabout" style="width: 18rem;">
-            <img src="./photos/download (5).png" class="card-img-top" alt="...">
-            <div class="card-bodyabout">
-                <p class="card-text">I create the fitness tracking window forms with .Net framework. I create with C#. I
-                    also show in Github.</p>
-            </div>
-        </div>
-        <div class="cardabout" style="width: 18rem;">
-            <img src="./photos/download (4).png" class="card-img-top" alt="...">
-            <div class="card-bodyabout">
-                <p class="card-text">I'm learning on PHP and Kotlin. Now, I don't show result.</p>
-            </div>
-        </div>
-    </section>
-    <!-- About -->
-    <!-- Project -->
-    <section id="project" class="project-section">
-        <div class="cardproject" style="width: 18rem;">
-            <img src="./photos/images.jpg" class="card-img-top" alt="...">
-            <div class="card-bodyproject">
-                <p class="card-text">I created the responsive Coffee Website with Html, CSS and Java Script.</p>
-            </div>
-        </div>
-        <div class="cardproject" style="width: 18rem;">
-            <img src="./photos/images1.jpg" class="card-img-top" alt="...">
-            <div class="card-bodyproject">
-                <p class="card-text">I created the Fitness Tracking with C#.It aslo includes the database. I show in
-                    Github.</p>
-            </div>
-        </div>
-        <div class="cardproject" style="width: 18rem;">
-            <img src="./photos/images2.jpg" class="card-img-top" alt="...">
-            <div class="card-bodyproject">
-                <p class="card-text">I created the database with mySQL. I show in
-                    Github.</p>
-            </div>
-        </div>
-        <div class="cardproject" style="width: 18rem;">
-            <img src="./photos/images3.jpg" class="card-img-top" alt="...">
-            <div class="card-bodyproject">
-                <p class="card-text">I created the Birthday Card with Html and CSS. I show in
-                    Github.</p>
-            </div>
-        </div>
-        <div class="cardproject" style="width: 18rem;">
-            <img src="./photos/images4.jpg" class="card-img-top" alt="...">
-            <div class="card-bodyproject">
-                <p class="card-text">I created the app with Figma.I show in
-                    qr scan.</p>
-            </div>
-        </div>
-    </section>
-    <!-- Project -->
-    <!-- Social -->
-    <section id="social" class="social-section">
-        <div class="cardsocial">
+        </section>
 
-            <img src="./photos/download (6).png" class="img-fluid rounded-start" alt="...">
-            <img src="./photos/qr.png" class="img-fluid rounded-start" alt="...">
 
-        </div>
-    </section>
-    <!-- Social -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
 
-    <script>
-        const themeToggle = document.getElementById('themeToggle');
-        const icon = themeToggle.querySelector('i');
+        <!-- Projects -->
+        <section id="projects" class="projects">
 
-        themeToggle.addEventListener('click', () => {
-            document.body.classList.toggle('dark-mode');
+            <div class="container">
 
-            if (document.body.classList.contains('dark-mode')) {
-                icon.classList.remove('fa-moon');
-                icon.classList.add('fa-sun');
-            } else {
-                icon.classList.remove('fa-sun');
-                icon.classList.add('fa-moon');
-            }
-        });
-    </script>
+                <div class="section-heading">
+                    <span class="small-title">FEATURED PROJECTS</span>
+
+                    <h2>Some of My Projects</h2>
+                </div>
+
+
+                <div class="project-grid">
+
+                    <article class="project-card">
+
+                        <img src="./photos/images.jpg" alt="Project">
+
+                        <div class="project-content">
+
+                            <span>01</span>
+
+                            <h3>Coffee Website</h3>
+
+                            <p>
+                                A responsive website for a coffee shop
+                                with online ordering with only front-end.
+                            </p>
+
+                            <a href="">
+                                To View Project in GitHub
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-card">
+
+                        <img src="./photos/images6.jpg" alt="Project">
+
+                        <div class="project-content">
+
+                            <span>02</span>
+
+                            <h3>Fitness Tracking</h3>
+
+                            <p>
+                                A mobile application for tracking fitness activities
+                                and managing workout routines with kotlin and backend PHP API and MySQL database.
+                            </p>
+
+                            <a href="#">
+                                To View Project in GitHub
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="project-card">
+
+                        <img src="./photos/images1.jpg" alt="Project">
+
+                        <div class="project-content">
+
+                            <span>03</span>
+
+                            <h3>Fitness Tracker</h3>
+
+                            <p>
+                                A window application for tracking fitness activities and managing workout routines with
+                                a user-friendly interface with C# and .Net framework.
+                            </p>
+
+                            <a href="#">
+                                To View Project in GitHub
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="project-card">
+
+                        <img src="./photos/images3.jpg" alt="Project">
+
+                        <div class="project-content">
+
+                            <span>04</span>
+
+                            <h3>My Birthday</h3>
+
+                            <p>
+                                A website for celebrating birthdays with interactive features, video messages, and
+                                personalized content with HTML, CSS, and JavaScript.
+                            </p>
+
+                            <a href="#">
+                                To View Project in GitHub
+                            </a>
+
+                        </div>
+
+                    </article>
+                    <article class="project-card">
+
+                        <img src="./photos/images4.jpg" alt="Project">
+
+                        <div class="project-content">
+
+                            <span>05</span>
+
+                            <h3>Hospital Management System</h3>
+
+                            <p>
+                                A app for managing hospital operations, patient records, and appointment scheduling with
+                                a user-friendly interface with Figma and software engineering architecture.
+
+                            </p>
+
+                            <a href="#">
+                                To View Project in GitHub
+                            </a>
+
+                        </div>
+
+                    </article>
+                    <article class="project-card">
+
+                        <img src="./photos/images7.jpg" alt="Project">
+
+                        <div class="project-content">
+
+                            <span>06</span>
+
+                            <h3>Food Fusion Website</h3>
+
+                            <p>
+                                A website for showcasing and sharing fusion cuisine with an interactive recipe database
+                                and user-generated content with HTML, CSS, and JavaScript. The backend is built with PHP
+                                and MySQL to handle user authentication and recipe management.
+
+                            </p>
+
+                            <a href="">
+                                To View Project in GitHub
+                            </a>
+
+                        </div>
+
+                    </article>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Contact -->
+        <section id="contact" class="contact">
+
+            <div class="container contact-container">
+
+                <div>
+                    <span class="small-title">LET'S WORK TOGETHER</span>
+
+                    <h2>Have a project in mind?</h2>
+
+                    <p>
+                        I'm always open to discussing new projects
+                        and opportunities.
+                    </p>
+
+                    <a href="#home" class="primary-btn">
+                        Get In Touch
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer id="footer">
+
+            <div class="container footer-container">
+
+                <p>
+                    © 2026 Su Myat Noe Software Engineer. All rights reserved.
+                </p>
+
+                <div class="social-links">
+                    <a href="https://github.com/sumyat010-svg">GitHub</a>
+                    <a href="">LinkedIn</a>
+                    <a href="https://www.facebook.com/share/1Hh4HzbqRw/?mibextid=wwXIfr">Facebook</a>
+                    <a href="https://t.me/anann1822">Telegram</a>
+                </div>
+
+            </div>
+
+        </footer>
+
+
+        <script src="js/index.js"></script>
+
+    </body>
+
+    </html>
+
 </body>
 
 </html>
